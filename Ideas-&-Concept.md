@@ -1,0 +1,1 @@
+Ik gebruik zelf soms dating apps en ken dus wel veel praktijken die zei gebruiken voor hun app. Ook ken ik mijn irritaties met de apps (...misschien komt het soms ook door mezelf) dus dit heb ik gebruikt. Ik heb ook gehoord van een andere app die wel een soort kalender systeem heeft maar niet op de manier dat ik heb bedacht. Dit was mijn inspiratie. (Breeze)
