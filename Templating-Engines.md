@@ -1,0 +1,1 @@
+Ik heb gekeken naar Handlebars en naar EJS en heb gekozen voor Handlebars omdat ik het meer leesbaar vond. Of het makkelijker is moet ik nog zien maar tot nu heb ik nog genoeg errors om uit te werken.
