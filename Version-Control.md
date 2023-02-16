@@ -1,0 +1,3 @@
+Ik gebruik beide Terminal en de ingebouwde Version control van Visual Studio Code, ik heb 2 branches opgezet maar gebruik eigenlijk alleen maar de Main branch. De reden hiervoor is omdat ik nu nog alleen werk en dus niet echt branches nodig heb. Als ik in een groep zou werken dan zouden branches veel handiger zijn om mee te werken. Ik commit altijd wanneer ik iets afgemaakt hebt of als ik voor de dag klaar ben. Dus het ligt eraan wat ik aan het doen ben op de dag van hoeveel commits ik maak. (Kleine dingen opzetten = veel commits - Grote dingen maken = weinig commits)
+
+Ik heb nog geen problemen gehad met Github of enige merge conflicts etc.
