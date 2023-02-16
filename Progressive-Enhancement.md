@@ -1,0 +1,1 @@
+Progressive Enhancement is wat de user krijgt voordat je als je een slome computer of slecht internet hebt en niet alles wordt goed ingeladen. Het is dus een basic scherm waar alles op laten zien word. Iemand met snel internet die alles goed kan laden heeft de "Enhanced" features van de website.
