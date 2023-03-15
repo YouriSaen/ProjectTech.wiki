@@ -1,0 +1,2 @@
+Alle server side Javascript zit in de server.js folder en dat stuurt alle data die ik nodig heb om in mijn design te zetten naar de views. Data van verschillende collections worden opgeslagen en verwijdert vanuit de website.
+Routes zijn gestructured op de manier dat wij geleerd hebben in de les.
