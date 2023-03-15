@@ -13,7 +13,7 @@
 
 ## Server-side
 * [Templating engine](https://github.com/YouriSaen/ProjectTech/wiki/Templating-Engines)
-* [Application structure](https://github.com/YouriSaen/ProjectTech/wiki/Structure)
+* [Application structure](https://github.com/YouriSaen/ProjectTech/wiki/Application-structure)
 * [Database structure](https://github.com/YouriSaen/ProjectTech/wiki/Database)
 
 ## Client-side
