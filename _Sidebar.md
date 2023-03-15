@@ -19,9 +19,3 @@
 ## Client-side
 * [Progressive Enhancement](https://github.com/YouriSaen/ProjectTech/wiki/Progressive-Enhancement)
 * [API's research](https://github.com/YouriSaen/ProjectTech/wiki/API-Structure)
-* [Client-side Component](https://github.com/cmda-bt/pt-course-21-22/wiki/component) -
-
-## Meta 
-* [Feedback](https://github.com/cmda-bt/pt-course-21-22/wiki/feedback) -
-* [Process](https://github.com/cmda-bt/pt-course-21-22/wiki/process) -
-* [Resources](https://github.com/cmda-bt/pt-course-21-22/wiki/resources) -
