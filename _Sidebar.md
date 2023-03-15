@@ -9,7 +9,7 @@
 * [Version Control](https://github.com/YouriSaen/ProjectTech/wiki/Version-Control)
 * [Local Dev Environment](https://github.com/YouriSaen/ProjectTech/wiki/Local-Dev-Environment)
 * [Linters and Standards](https://github.com/YouriSaen/ProjectTech/wiki/Linters-and-standards)
-* [Deployment](https://github.com/cmda-bt/pt-course-21-22/wiki/deployment) -
+* [Deployment](https://github.com/YouriSaen/ProjectTech/wiki/Deployment) -
 
 ## Server-side
 * [Templating engine](https://github.com/YouriSaen/ProjectTech/wiki/Templating-Engines)
