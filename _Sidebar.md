@@ -1,6 +1,6 @@
 ## Concept
 * [Ideas & Concept](https://github.com/YouriSaen/ProjectTech/wiki/Ideas-&-Concept)
-* [Target Audience](https://github.com/cmda-bt/pt-course-21-22/wiki/audience) -
+* [Target Audience](https://github.com/YouriSaen/ProjectTech/wiki/Target-Audience)
 * [Job Stories](https://github.com/YouriSaen/ProjectTech/wiki/Job-stories)
 * [Requirements](https://github.com/YouriSaen/ProjectTech/wiki/Requirements-list)
 * [Design & Styling](https://github.com/YouriSaen/ProjectTech/wiki/Design-and-styling)
