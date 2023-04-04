@@ -1,6 +1,6 @@
 ## Concept
 * [Ideas & Concept](https://github.com/YouriSaen/ProjectTech/wiki/Ideas-&-Concept)
-* [Target Audience](https://github.com/YouriSaen/ProjectTech/wiki/Target-Audience)
+* [Competition research](https://github.com/YouriSaen/ProjectTech/wiki/Competition-research)
 * [Job Stories](https://github.com/YouriSaen/ProjectTech/wiki/Job-stories)
 * [Requirements](https://github.com/YouriSaen/ProjectTech/wiki/Requirements-list)
 * [Design & Styling](https://github.com/YouriSaen/ProjectTech/wiki/Design-and-styling)
