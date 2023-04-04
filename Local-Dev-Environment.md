@@ -9,6 +9,7 @@ VSCode daarentegen is nog steeds erg handig en comfortabel om te gebruiken. Je k
 # Thema en Font
 Ik gebruik de Dark+ thema van VSCode zelf met de standaard font die daarbij geleverd is:
 Menlo, Monaco, 'Courier New', monospace
+
 <img width="452" alt="image" src="https://user-images.githubusercontent.com/46448370/229810392-bc608802-7e3e-4fb6-9064-4473dbdcf3dc.png">
 
 # Extensions
