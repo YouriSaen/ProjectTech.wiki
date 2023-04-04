@@ -1,1 +1,0 @@
-Mijn Target Audience zijn de zelfde audience die Tinder, Bumble of Breeze zouden gebruiken. Dus laten we zeggen personen onder de 25 jaar. Ik heb mijn website ook app first gemaakt want ik denk dat het hier het meest op gebruikt zou worden.
