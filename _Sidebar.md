@@ -20,3 +20,6 @@
 * [Progressive Enhancement](https://github.com/YouriSaen/ProjectTech/wiki/Progressive-Enhancement)
 * [Client side Component](https://github.com/YouriSaen/ProjectTech/wiki/Client-side-components)
 * [API's research](https://github.com/YouriSaen/ProjectTech/wiki/API-Structure)
+
+## Meta
+* [Feedback](https://github.com/YouriSaen/ProjectTech/wiki/Feedback)
