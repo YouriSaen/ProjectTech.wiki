@@ -24,6 +24,7 @@ Designs waar ik naar heb gekeken van Bumble:
 
 # Breeze
 Mijn laatste app waar ik naar heb gekeken is Breeze. Breeze heeft even wat meer van wat ik aan het maken ben. Op Breeze kan je niet chatten, en ook niet oneindig swipen. Je krijgt een set aantal personen te zien en daarna ga je een datumprikker maken waarop je wel en niet kan. Zo krijg je de persoon te zien op de date voordat je met haar chat. Dit is ook waar mijn inspiratie vandaan kwam om dit te maken.
+
 <img width='500px' src='https://user-images.githubusercontent.com/46448370/229806102-29ed577c-c61e-44c7-88a4-be79e490c674.png'>
 
 Zoals je kan zien is mijn design heel anders geworden dan dit.
